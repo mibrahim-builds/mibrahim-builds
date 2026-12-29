@@ -15,7 +15,7 @@ Client names are anonymised. Details available in interview where confidentialit
 - Hosting, DNS, SSL and email troubleshooting across production sites.
 
 ## Skills
-WordPress, WooCommerce, custom themes and plugins, Elementor, Divi 5, Gutenberg, PHP, MySQL, JavaScript, HTML, CSS, WordPress REST API, Git, HubSpot, GoHighLevel, SEO, speed and performance, security, server, domain, hosting, DNS and email troubleshooting.
+WordPress, WooCommerce, custom themes and plugins, Elementor, Divi 5, Gutenberg, PHP, Laravel, CodeIgniter, MySQL, JavaScript, HTML, CSS, WordPress REST API, Git, HubSpot, GoHighLevel, SEO, speed and performance, security, server, domain, hosting, DNS and email troubleshooting.
 
 ## How I work
 Team lead: plan client work, assign tasks, review code, support junior developers. Git for version control, staging first, verified changes only to live.
